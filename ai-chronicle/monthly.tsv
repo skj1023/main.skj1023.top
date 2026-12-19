@@ -1,50 +1,78 @@
-2022|11|ChatGPT 公开发布|重点|对话式 AI 第一次以极低门槛进入大众生活。|AI 从后台模型变成了每个人都能直接使用的产品入口。|https://openai.com/index/chatgpt/
-2022|12|“它居然真的会写”|小节点|社交平台开始大量分享提示词、作文、代码和对话截图。|AI 的第一轮扩散来自普通人的亲身试用。|https://openai.com/index/chatgpt/
-2023|01|AI 使用从尝鲜变成日常话题|小节点|学校、媒体和公司开始讨论写作、搜索和知识工作会不会被重新定义。|“AI 会不会替代人”成为大众问题。|https://openai.com/index/chatgpt/
-2023|02|Bing Chat 与生成式搜索|重点|微软将对话模型接进搜索入口，搜索不再只是返回链接。|AI 开始争夺浏览器、搜索和信息获取入口。|https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-bing-and-microsoft-edge-your-copilot-for-the-web/
-2023|03|GPT-4 与 Midjourney V5|重点|更强的复杂任务能力与更逼真的图像生成同时出现。|生成式 AI 从聊天玩具变成创作和专业工作的基础设施。|https://openai.com/index/gpt-4-research/
-2023|04|AutoGPT：Agent 想象提前出现|小节点|社区尝试让模型自己拆解任务、调用工具并循环执行。|让 AI 自己做完一件事的愿望，比稳定工程方法更早到来。|https://github.com/Significant-Gravitas/AutoGPT
-2023|05|PaLM 2、Bard 与模型竞赛公开化|重点|Google 等公司正式把大模型带进产品竞争。|AI 竞争进入平台、搜索、办公和云服务的全面竞赛。|https://blog.google/technology/ai/google-palm-2-ai-large-language-model/
-2023|06|RAG 与企业知识库成为落地关键词|小节点|企业探索让模型检索内部资料，而不是只依赖训练记忆。|给模型接上自己的资料，成为早期企业 AI 架构。|https://arxiv.org/abs/2005.11401
-2023|07|Code Interpreter 开放|重点|模型开始运行 Python、分析文件、生成图表和处理数据。|AI 从给建议迈向在受控环境中实际操作。|https://openai.com/index/code-interpreter/
-2023|08|Custom Instructions：AI 开始记住偏好|小节点|用户可以告诉 ChatGPT 自己是谁、喜欢怎样的回答。|个性化和上下文成为 AI 产品体验的重要组成部分。|https://openai.com/index/custom-instructions-for-chatgpt/
-2023|09|语音、图像输入与实时对话|重点|AI 开始能看图、听语音、用更自然的方式交流。|人与 AI 的交互从键盘文本扩展到多模态沟通。|https://openai.com/index/chatgpt-can-see-hear-and-speak/
-2023|10|DALL·E 3 与内容安全讨论|小节点|图像生成更容易控制，版权、肖像和内容边界进入公众视野。|生成能力变强的同时，社会开始要求可控和负责任。|https://openai.com/index/dall-e-3/
-2023|11|GPTs、GPT-4 Turbo 与 DevDay|重点|模型可以被配置成专门助手，开发者获得更多工具和上下文能力。|AI 从一个通用聊天框分化成应用生态。|https://openai.com/index/introducing-gpts/
-2023|12|Gemini 1.0 与多模态模型竞争|重点|Google 发布 Gemini，模型竞争进入多模态和平台生态阶段。|谁拥有最强模型成为产品、云和搜索的战略问题。|https://blog.google/technology/ai/google-gemini-ai/
-2024|01|GPT Store 与个人 AI 应用目录|小节点|定制助手开始以应用目录方式被发现和分享。|AI 应用分发开始寻找类似 App Store 的新形态。|https://openai.com/index/introducing-the-gpt-store/
-2024|02|Sora：生成视频与世界模型想象|重点|文本生成视频把生成式 AI 推向动态场景、镜头和物理世界。|AI 被期待的不只是生成内容，而是理解和模拟世界。|https://openai.com/index/sora/
-2024|03|Claude 3 与开放模型竞速|重点|Claude 3 把长文本、视觉和复杂任务能力带入更广泛比较。|模型评测从单一分数走向任务、上下文和成本综合比较。|https://www.anthropic.com/news/claude-3-family
-2024|04|Llama 3：开源模型进入主流|重点|Meta 发布 Llama 3，开放权重模型成为生态竞争力量。|能力不再只在少数 API 中，也可以本地部署。|https://ai.meta.com/blog/meta-llama-3/
-2024|05|GPT-4o：实时多模态体验|重点|文本、视觉和语音在更自然的实时交互中统一起来。|AI 助手开始更像可以看、听、说的实时伙伴。|https://openai.com/index/hello-gpt-4o/
-2024|06|Artifacts 与工作空间式 AI|小节点|生成结果被放进可持续编辑、预览和迭代的空间。|AI 输出从聊天记录变成可以继续工作的对象。|https://www.anthropic.com/news/claude-3-5-sonnet
-2024|07|Claude 3.5 Sonnet 与 Computer Use|重点|代码、视觉理解和电脑操作成为模型能力的下一站。|竞争从回答像不像人转向能否操作真实软件。|https://www.anthropic.com/news/3-5-models-and-computer-use
-2024|08|小模型、量化和本地 AI 扩散|小节点|模型压缩和消费级硬件让本地运行越来越可行。|AI 的未来不只属于云端，也进入个人电脑和边缘设备。|https://github.com/ggerganov/llama.cpp
-2024|09|o1：推理时间成为新变量|重点|OpenAI 把更多回答前计算用于复杂推理，推理模型成为新类别。|模型可以通过想得更久换取更好的复杂问题表现。|https://openai.com/index/introducing-openai-o1-preview/
-2024|10|Computer Use 与 Agent 工程问题暴露|小节点|模型尝试操作浏览器和桌面，可靠性、权限和安全成为核心问题。|Agent 的难点不只在模型，而在环境、工具、反馈和恢复。|https://www.anthropic.com/news/3-5-models-and-computer-use
-2024|11|Anthropic 发布模型上下文协议 MCP|重点|11 月 25 日，Anthropic 公开 MCP，定义 AI 应用连接数据源和工具的通用方式。|同一套连接器可以供多个兼容的 AI 应用使用。|https://www.anthropic.com/news/model-context-protocol
-2024|12|Gemini 2.0 与 o3：Agent 信号|重点|新一代模型同时强调推理、多模态和工具使用。|行业开始把能否完成任务放在能否生成漂亮答案之前。|https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/
-2025|01|DeepSeek-R1 与低成本推理冲击|重点|DeepSeek-R1 让推理、开源、蒸馏和成本效率成为全球讨论中心。|更强 AI 不一定只能走更大、更贵、更封闭的路线。|https://github.com/deepseek-ai/DeepSeek-R1
-2025|02|Claude 3.7：混合推理产品化|重点|思考模式和快速回答被放进同一个产品体验。|推理从实验室能力变成用户可以选择的工作模式。|https://www.anthropic.com/news/claude-3-7-sonnet
-2025|03|OpenAI 推出 Responses API|重点|3 月 11 日，OpenAI 发布 Responses API 和 Agents SDK，提供网页搜索、文件搜索和电脑操作工具。|开发者可以追踪智能体用了哪些工具，查找任务在哪一步出错。|https://openai.com/index/new-tools-for-building-agents/
-2025|04|Llama 4、GPT-4.1 与开发者工作流|重点|模型竞争继续向代码、长上下文、工具调用和成本效率集中。|模型能力和开发者环境、评测、权限与流程绑在一起。|https://ai.meta.com/blog/llama-4-multimodal-intelligence/
-2025|05|AI coding agent 与 vibe coding 扩散|重点|更多人用自然语言描述目标，让 AI 创建、修改和调试应用。|编程门槛下降，但审查、测试和需求表达更重要。|https://code.claude.com/docs/en/best-practices
-2025|06|Harness Engineering 成为新工程视角|重点|团队把工具、上下文、测试、反馈、权限和记忆设计成 Agent 工作环境。|Prompt 不再是全部，稳定 AI 工作依赖可观测、可恢复的 Harness。|https://code.claude.com/docs/en/best-practices
-2025|07|ChatGPT agent：从回答到执行任务|重点|AI 把浏览、研究、文件处理和行动组合成完整任务流程。|产品评价从一次回答质量转向任务完成率与可控性。|https://openai.com/index/introducing-chatgpt-agent/
-2025|08|多 Agent 和个人自动化进入实践|小节点|研究、写作、编程和信息整理被拆成多个可以协作的角色。|AI 开始像一个小团队，而不是单一聊天对象。|https://www.anthropic.com/news/model-context-protocol
-2025|09|长期记忆与主动式助手被重新讨论|小节点|用户期待 AI 记住偏好并持续推进目标。|上下文窗口逐渐扩展为长期关系和持续任务。|https://openai.com/index/memory-and-new-controls-for-chatgpt/
-2025|10|电脑、浏览器和终端成为 Agent 工作台|小节点|AI 核心场景扩展到开发环境、浏览器、文件系统和企业软件。|真正的 Agent 需要一个可以观察、操作和验证的世界。|https://www.anthropic.com/news/3-5-models-and-computer-use
-2025|11|AI 产品竞争进入系统阶段|小节点|模型、工具、数据、权限、评测、记忆和体验被放在一起比较。|最强模型逐渐让位于最能完成真实事情的系统。|https://www.anthropic.com/news/model-context-protocol
-2025|12|从 Copilot 到数字协作者|重点|AI 助手开始被期待长期参与项目，而不只是临时补充内容。|人类从执行每一步转向设定目标、监督过程和验收结果。|https://code.claude.com/docs/en/best-practices
-2026|01|个人 AI 的常驻化趋势|小节点|AI 从被打开的网站，变成连接文件、消息和工具的常驻层。|个人 AI 开始成为产品形态，而不仅是聊天功能。|https://github.com/openclaw/openclaw
-2026|02|OpenClaw：让 AI 进入个人工作环境|重点|以个人环境为中心的 Agent 形态受到关注，重点转向授权后能做什么。|AI 被想象成连接本地资料、应用和日常任务的数字伙伴。|https://github.com/openclaw/openclaw
-2026|03|Agent 安全与授权成为日常问题|小节点|AI 能读取资料、调用工具和执行操作后，权限、确认和审计不可回避。|AI 越能做事，就越需要边界和可追溯记录。|https://www.anthropic.com/news/3-5-models-and-computer-use
-2026|04|从 Prompt Engineering 到 Harness Engineering|重点|行业转向设计 Agent 的上下文、工具、测试和反馈闭环。|可靠性不再只靠更强模型，而要靠更好的工作环境。|https://code.claude.com/docs/en/best-practices
-2026|05|Claude 让用户调节思考力度|小节点|5 月 28 日，Anthropic 发布 Claude Opus 4.8，同时在网页版开放思考力度设置。|同一个模型，快速改写和复杂推理可以用不同的思考预算。|https://www.anthropic.com/news/claude-opus-4-8
-2026|06|Claude Fable 5 发布三天后暂停访问|重点|6 月 9 日，Anthropic 发布 Claude Fable 5。12 日，公司暂停了 Fable 5 和 Mythos 5 的访问。|依赖云端模型的工作流，也要考虑服务突然中断时如何接手。|https://www.anthropic.com/news/claude-fable-5-mythos-5
-2026|07|Claude Fable 5 与 Mythos 5 恢复访问|小节点|Anthropic 在 6 月 30 日发布重新部署公告，7 月 1 日更新确认两款模型已恢复访问。|从暂停到恢复相隔近三周，发布日并不等于持续可用的起点。|https://www.anthropic.com/news/redeploying-fable-5
-2026|08|DeepSeek 开放视觉理解实验模型|小节点|8 月 21 日，DeepSeek 在 API 上线 V4-Flash-Vision-Exp，供开发者测试图像理解能力。|开发者可以把截图交给模型分析，少一道手动转述的步骤。|https://api-docs.deepseek.com/updates/#date-2026-08-21
-2026|09|DeepSeek V4.1 Flash 原生支持视觉输入|重点|9 月 10 日，DeepSeek 发布 V4.1 Flash，替代上一代 Flash 和视觉实验模型。|文字和图片可以交给同一款正式模型处理，不必另选实验版本。|https://api-docs.deepseek.com/updates/#date-2026-09-10
-2026|10|DeepSeek 开放自研搜索接口|小节点|10 月 17 日，DeepSeek 将支撑自家联网检索的搜索引擎通过 API 开放给开发者。|开发者可以单独调用搜索服务，再决定把哪些资料交给模型。|https://api-docs.deepseek.com/updates/#date-2026-10-17
-2026|11|Genie 4 让用户实时改写虚拟世界|重点|11 月 18 日，Google 开始向符合条件的 AI Ultra 订阅者开放 Genie 4。用户能在探索途中用文字改变天气、添加角色。|一句话改动的是正在探索的环境，用户可以接着走进去看结果。|https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/
-2026|12|DeepSeek 更新电脑操作能力|重点|12 月 14 日，DeepSeek 推出 V4.1-Flash-1214。配合智能体框架并获得授权后，模型可在后台读取屏幕、连续操作电脑。|让模型代办多步任务时，用户还要决定开放哪些权限、在哪一步接手。|https://api-docs.deepseek.com/updates/#date-2026-12-14
+2022|11|ChatGPT 公开发布|重点|对话式 AI 第一次以极低门槛进入大众生活。|AI 从后台模型变成了每个人都能直接使用的产品入口。|https://openai.com/index/chatgpt/|OpenAI|大模型|综合|月度回顾
+2022|12|“它居然真的会写”|小节点|社交平台开始大量分享提示词、作文、代码和对话截图。|AI 的第一轮扩散来自普通人的亲身试用。|https://openai.com/index/chatgpt/|OpenAI|大模型|综合|月度回顾
+2023|01|AI 使用从尝鲜变成日常话题|小节点|学校、媒体和公司开始讨论写作、搜索和知识工作会不会被重新定义。|“AI 会不会替代人”成为大众问题。|https://openai.com/index/chatgpt/|跨行业|大模型|综合|月度回顾
+2023|02|Bing Chat 与生成式搜索|重点|微软将对话模型接进搜索入口，搜索不再只是返回链接。|AI 开始争夺浏览器、搜索和信息获取入口。|https://blogs.microsoft.com/blog/2023/02/07/reinventing-search-with-a-new-ai-powered-bing-and-microsoft-edge-your-copilot-for-the-web/|Microsoft|大模型|综合|月度回顾
+2023|03|GPT-4 与 Midjourney V5|重点|更强的复杂任务能力与更逼真的图像生成同时出现。|生成式 AI 从聊天玩具变成创作和专业工作的基础设施。|https://openai.com/index/gpt-4-research/|OpenAI、Midjourney|多模态|综合|月度回顾
+2023|04|AutoGPT：Agent 想象提前出现|小节点|社区尝试让模型自己拆解任务、调用工具并循环执行。|让 AI 自己做完一件事的愿望，比稳定工程方法更早到来。|https://github.com/Significant-Gravitas/AutoGPT|开源社区|Agent|综合|月度回顾
+2023|05|PaLM 2、Bard 与模型竞赛公开化|重点|Google 等公司正式把大模型带进产品竞争。|AI 竞争进入平台、搜索、办公和云服务的全面竞赛。|https://blog.google/technology/ai/google-palm-2-ai-large-language-model/|Google|大模型|综合|月度回顾
+2023|05|Claude 的上下文扩至 10 万 token|重点|5 月 11 日，Anthropic 公布 10 万 token 上下文窗口。演示中，Claude Instant 从《了不起的盖茨比》全文里找出了一处改写。|读者可以把整本书交给模型，再追问分散在不同章节里的细节。|https://www.anthropic.com/news/100k-context-windows|Anthropic|大模型|海外|发布记录
+2023|06|RAG 与企业知识库成为落地关键词|小节点|企业探索让模型检索内部资料，而不是只依赖训练记忆。|给模型接上自己的资料，成为早期企业 AI 架构。|https://arxiv.org/abs/2005.11401|跨行业|大模型|综合|月度回顾
+2023|07|Code Interpreter 开放|重点|模型开始运行 Python、分析文件、生成图表和处理数据。|AI 从给建议迈向在受控环境中实际操作。|https://openai.com/index/code-interpreter/|OpenAI|Agent|综合|月度回顾
+2023|07|Claude 2 开放网页公测|小节点|7 月 11 日，Anthropic 发布 Claude 2，开放 API，并向美国和英国用户推出网页版公测。|不必先写代码接入 API，普通用户也能直接试用 Claude。|https://www.anthropic.com/news/claude-2|Anthropic|大模型|海外|发布记录
+2023|08|Custom Instructions：AI 开始记住偏好|小节点|用户可以告诉 ChatGPT 自己是谁、喜欢怎样的回答。|个性化和上下文成为 AI 产品体验的重要组成部分。|https://openai.com/index/custom-instructions-for-chatgpt/|OpenAI|大模型|综合|月度回顾
+2023|08|通义千问开放 70 亿参数模型|重点|8 月 3 日，通义千问发布 Qwen-7B 基础模型和对话版 Qwen-7B-Chat。|开发者既可以直接搭建聊天应用，也可以从基础模型开始训练自己的版本。|https://github.com/QwenLM/Qwen#news-and-updates|通义千问|大模型|中国|发布记录
+2023|09|语音、图像输入与实时对话|重点|AI 开始能看图、听语音、用更自然的方式交流。|人与 AI 的交互从键盘文本扩展到多模态沟通。|https://openai.com/index/chatgpt-can-see-hear-and-speak/|OpenAI|多模态|综合|月度回顾
+2023|09|Ray-Ban Meta 眼镜接入语音助手|重点|Meta 与依视路陆逊梯卡公布新一代智能眼镜。首发时，只有美国用户可测试用“Hey Meta”唤醒 AI 助手。|走路时想问个问题，用户可以直接开口，不必掏出手机。|https://about.fb.com/news/2023/09/new-ray-ban-meta-smart-glasses/|Meta|AI 硬件|海外|发布记录
+2023|09|千问发布 Qwen-Agent|小节点|9 月 25 日，千问团队在发布 Qwen-14B 和对话版的同时，推出 Qwen-Agent 和 qwen.cpp。|开发者拿到模型后，还可以用配套框架试做能调用工具的助手。|https://github.com/QwenLM/Qwen#news-and-updates|通义千问|Agent|中国|发布记录
+2023|10|DALL·E 3 与内容安全讨论|小节点|图像生成更容易控制，版权、肖像和内容边界进入公众视野。|生成能力变强的同时，社会开始要求可控和负责任。|https://openai.com/index/dall-e-3/|OpenAI|多模态|综合|月度回顾
+2023|10|千问推出 8 位量化对话模型|小节点|10 月 17 日，千问发布 70 亿和 140 亿参数对话模型的 Int8 版本。|用更少的位数存储权重，可以降低本地运行模型的显存门槛。|https://github.com/QwenLM/Qwen#news-and-updates|通义千问|算力|中国|发布记录
+2023|11|GPTs、GPT-4 Turbo 与 DevDay|重点|模型可以被配置成专门助手，开发者获得更多工具和上下文能力。|AI 从一个通用聊天框分化成应用生态。|https://openai.com/index/introducing-gpts/|OpenAI|Agent|综合|月度回顾
+2023|11|千问支持昇腾和海光芯片推理|重点|11 月 30 日，千问团队宣布支持在昇腾 910 和海光 DCU 上运行推理，并同步发布 18 亿和 720 亿参数模型。|已经采购国产加速卡的团队，有了可参考的模型部署方案。|https://github.com/QwenLM/Qwen#news-and-updates|通义千问|算力|中国|发布记录
+2023|12|Gemini 1.0 与多模态模型竞争|重点|Google 发布 Gemini，模型竞争进入多模态和平台生态阶段。|谁拥有最强模型成为产品、云和搜索的战略问题。|https://blog.google/technology/ai/google-gemini-ai/|Google|多模态|综合|月度回顾
+2024|01|GPT Store 与个人 AI 应用目录|小节点|定制助手开始以应用目录方式被发现和分享。|AI 应用分发开始寻找类似 App Store 的新形态。|https://openai.com/index/introducing-the-gpt-store/|OpenAI|Agent|综合|月度回顾
+2024|02|Sora：生成视频与世界模型想象|重点|文本生成视频把生成式 AI 推向动态场景、镜头和物理世界。|AI 被期待的不只是生成内容，而是理解和模拟世界。|https://openai.com/index/sora/|OpenAI|多模态|综合|月度回顾
+2024|03|Claude 3 与开放模型竞速|重点|Claude 3 把长文本、视觉和复杂任务能力带入更广泛比较。|模型评测从单一分数走向任务、上下文和成本综合比较。|https://www.anthropic.com/news/claude-3-family|Anthropic|多模态|综合|月度回顾
+2024|03|NVIDIA 发布 Blackwell 计算平台|重点|3 月 18 日，NVIDIA 在 GTC 公布 Blackwell 平台，结合新一代 GPU 和 NVLink 互连技术，面向万亿参数级模型。|当一个模型分布在多张显卡上，卡与卡之间交换数据的速度也会影响回答要等多久。|https://nvidianews.nvidia.com/news/nvidia-blackwell-platform-arrives-to-power-a-new-era-of-computing|NVIDIA|算力|海外|发布记录
+2024|04|Llama 3：开源模型进入主流|重点|Meta 发布 Llama 3，开放权重模型成为生态竞争力量。|能力不再只在少数 API 中，也可以本地部署。|https://ai.meta.com/blog/meta-llama-3/|Meta|大模型|综合|月度回顾
+2024|05|GPT-4o：实时多模态体验|重点|文本、视觉和语音在更自然的实时交互中统一起来。|AI 助手开始更像可以看、听、说的实时伙伴。|https://openai.com/index/hello-gpt-4o/|OpenAI|多模态|综合|月度回顾
+2024|05|苹果 M4 芯片首发于 iPad Pro|小节点|5 月 7 日，苹果发布 M4 芯片。按苹果公布的峰值，其神经网络引擎每秒可执行 38 万亿次运算。|平板有了更多本地计算资源，但峰值算力不能直接换算成应用的响应速度。|https://www.apple.com/newsroom/2024/05/apple-introduces-m4-chip/|Apple|AI 硬件|海外|发布记录
+2024|06|Artifacts 与工作空间式 AI|小节点|生成结果被放进可持续编辑、预览和迭代的空间。|AI 输出从聊天记录变成可以继续工作的对象。|https://www.anthropic.com/news/claude-3-5-sonnet|Anthropic|Agent|综合|月度回顾
+2024|06|智谱开放 GLM-4-9B 系列|重点|6 月 5 日，智谱发布 GLM-4-9B 系列开源模型。|开发者可以把这一代 GLM 的 90 亿参数版本部署在自己的服务器上。|https://github.com/zai-org/GLM-4#project-updates|智谱|大模型|中国|发布记录
+2024|07|OpenAI 发布 GPT-4o mini|重点|7 月 18 日，OpenAI 推出支持文本和图像输入的 GPT-4o mini。|开发者可以把批量分类、信息提取等高频任务交给成本较低的小模型。|https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/|OpenAI|多模态|综合|发布记录
+2024|07|DeepSeek 接口支持函数调用|小节点|7 月 25 日，DeepSeek 为对话接口加入函数调用和 JSON 输出模式。|用户询问订单状态时，模型可以生成查询参数，由应用调用订单系统。|https://api-docs.deepseek.com/updates/#date-2024-07-25|DeepSeek|Agent|中国|发布记录
+2024|08|小模型、量化和本地 AI 扩散|小节点|模型压缩和消费级硬件让本地运行越来越可行。|AI 的未来不只属于云端，也进入个人电脑和边缘设备。|https://github.com/ggerganov/llama.cpp|开源社区|算力|综合|月度回顾
+2024|08|DeepSeek 用硬盘缓存上下文|小节点|8 月 2 日，DeepSeek API 上线基于硬盘的上下文缓存，降低缓存命中部分的输入费用。|反复向同一份长文档提问时，相同的开头可以复用，减少重复计算。|https://api-docs.deepseek.com/updates/#date-2024-08-02|DeepSeek|算力|中国|发布记录
+2024|09|o1：推理时间成为新变量|重点|OpenAI 把更多回答前计算用于复杂推理，推理模型成为新类别。|模型可以通过想得更久换取更好的复杂问题表现。|https://openai.com/index/introducing-openai-o1-preview/|OpenAI|大模型|综合|月度回顾
+2024|09|DeepSeek 合并对话和编程模型|重点|9 月 5 日，DeepSeek 将 V2 Chat 与 Coder V2 合并为 V2.5，原有两个接口名称仍可使用。|同一款模型能接着需求讨论写代码，应用不必在两个模型之间切换。|https://api-docs.deepseek.com/updates/#date-2024-09-05|DeepSeek|大模型|中国|发布记录
+2024|10|Computer Use 与 Agent 工程问题暴露|小节点|模型尝试操作浏览器和桌面，可靠性、权限和安全成为核心问题。|Agent 的难点不只在模型，而在环境、工具、反馈和恢复。|https://www.anthropic.com/news/3-5-models-and-computer-use|Anthropic|Agent|综合|月度回顾
+2024|10|Apple Intelligence 首批功能上线|重点|10 月 28 日，苹果通过系统更新向符合条件的 iPhone、iPad 和 Mac 推送写作工具、通知摘要和照片清理等功能。|用户可以在原来的应用里改写文字、移除照片中的杂物，不必把素材另传给聊天助手。|https://www.apple.com/newsroom/2024/10/apple-intelligence-is-available-today-on-iphone-ipad-and-mac/|Apple|多模态|海外|发布记录
+2024|11|Anthropic 发布模型上下文协议 MCP|重点|11 月 25 日，Anthropic 公开 MCP，定义 AI 应用连接数据源和工具的通用方式。|同一套连接器可以供多个兼容的 AI 应用使用。|https://www.anthropic.com/news/model-context-protocol|Anthropic|Agent|综合|发布记录
+2024|12|Gemini 2.0 与 o3：Agent 信号|重点|新一代模型同时强调推理、多模态和工具使用。|行业开始把能否完成任务放在能否生成漂亮答案之前。|https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/|Google、OpenAI|大模型|综合|月度回顾
+2025|01|DeepSeek-R1 与低成本推理冲击|重点|DeepSeek-R1 让推理、开源、蒸馏和成本效率成为全球讨论中心。|更强 AI 不一定只能走更大、更贵、更封闭的路线。|https://github.com/deepseek-ai/DeepSeek-R1|DeepSeek|大模型|中国|月度回顾
+2025|02|Claude 3.7：混合推理产品化|重点|思考模式和快速回答被放进同一个产品体验。|推理从实验室能力变成用户可以选择的工作模式。|https://www.anthropic.com/news/claude-3-7-sonnet|Anthropic|大模型|综合|月度回顾
+2025|02|ChatGPT 推出深度研究|重点|2 月 2 日，OpenAI 推出 deep research。它能多次检索网页，分析文本、图片和 PDF，并根据新线索调整搜索方向，最后生成报告。|用户可以委托助手沿着线索追查，再对照原始资料核实关键结论。|https://openai.com/index/introducing-deep-research/|OpenAI|Agent|海外|发布记录
+2025|03|OpenAI 推出 Responses API|重点|3 月 11 日，OpenAI 发布 Responses API 和 Agents SDK，提供网页搜索、文件搜索和电脑操作工具。|开发者可以追踪智能体用了哪些工具，查找任务在哪一步出错。|https://openai.com/index/new-tools-for-building-agents/|OpenAI|Agent|综合|发布记录
+2025|04|Llama 4、GPT-4.1 与开发者工作流|重点|模型竞争继续向代码、长上下文、工具调用和成本效率集中。|模型能力和开发者环境、评测、权限与流程绑在一起。|https://ai.meta.com/blog/llama-4-multimodal-intelligence/|Meta、OpenAI|大模型|综合|月度回顾
+2025|04|Google 公布专为推理设计的 Ironwood|重点|4 月 9 日，Google 在 Cloud Next 大会公布第七代 TPU Ironwood，这是 Google 首款专为推理设计的 TPU。|模型训练完毕后，每次回答仍要消耗算力。如何同时服务大量用户，开始直接影响芯片设计。|https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/|Google|算力|海外|发布记录
+2025|04|智谱发布 GLM-Z1 推理模型|小节点|4 月 14 日，智谱发布 GLM-4-32B-0414 系列，其中 GLM-Z1-32B 针对数学、代码和逻辑任务进一步训练。|开发者可以在相同参数规模下比较通用对话模型与专门推理模型的表现。|https://github.com/zai-org/GLM-4#project-updates|智谱|大模型|中国|发布记录
+2025|05|AI coding agent 与 vibe coding 扩散|重点|更多人用自然语言描述目标，让 AI 创建、修改和调试应用。|编程门槛下降，但审查、测试和需求表达更重要。|https://code.claude.com/docs/en/best-practices|跨行业|Agent|综合|月度回顾
+2025|06|Harness Engineering 成为新工程视角|重点|团队把工具、上下文、测试、反馈、权限和记忆设计成 Agent 工作环境。|Prompt 不再是全部，稳定 AI 工作依赖可观测、可恢复的 Harness。|https://code.claude.com/docs/en/best-practices|跨行业|Agent|综合|月度回顾
+2025|07|ChatGPT agent：从回答到执行任务|重点|AI 把浏览、研究、文件处理和行动组合成完整任务流程。|产品评价从一次回答质量转向任务完成率与可控性。|https://openai.com/index/introducing-chatgpt-agent/|OpenAI|Agent|综合|月度回顾
+2025|07|智谱发布视觉推理模型 GLM-4.1V|重点|7 月 2 日，智谱推出 GLM-4.1V-9B-Thinking 系列视觉语言模型。|遇到配图的几何题，用户可以把图和题干一起交给模型分析。|https://github.com/zai-org/GLM-4#project-updates|智谱|多模态|中国|发布记录
+2025|08|多 Agent 和个人自动化进入实践|小节点|研究、写作、编程和信息整理被拆成多个可以协作的角色。|AI 开始像一个小团队，而不是单一聊天对象。|https://www.anthropic.com/news/model-context-protocol|跨行业|Agent|综合|月度回顾
+2025|08|OpenAI 开放两款 gpt-oss 模型权重|重点|8 月 5 日，OpenAI 发布 gpt-oss-120b 和 gpt-oss-20b 两款开放权重推理模型。|开发者可以下载权重，在自己的硬件上运行推理模型，按可用资源选择版本。|https://openai.com/index/introducing-gpt-oss/|OpenAI|大模型|海外|发布记录
+2025|08|DeepSeek V3.1 支持两种思考模式|重点|8 月 21 日，DeepSeek 发布 V3.1，同一模型可在思考与非思考模式间切换。|简单问答可以直接作答，复杂问题则可以留出更多推理时间。|https://api-docs.deepseek.com/updates/#date-2025-08-21|DeepSeek|大模型|中国|发布记录
+2025|09|长期记忆与主动式助手被重新讨论|小节点|用户期待 AI 记住偏好并持续推进目标。|上下文窗口逐渐扩展为长期关系和持续任务。|https://openai.com/index/memory-and-new-controls-for-chatgpt/|跨行业|Agent|综合|月度回顾
+2025|10|电脑、浏览器和终端成为 Agent 工作台|小节点|AI 核心场景扩展到开发环境、浏览器、文件系统和企业软件。|真正的 Agent 需要一个可以观察、操作和验证的世界。|https://www.anthropic.com/news/3-5-models-and-computer-use|跨行业|Agent|综合|月度回顾
+2025|11|AI 产品竞争进入系统阶段|小节点|模型、工具、数据、权限、评测、记忆和体验被放在一起比较。|最强模型逐渐让位于最能完成真实事情的系统。|https://www.anthropic.com/news/model-context-protocol|跨行业|Agent|综合|月度回顾
+2025|12|从 Copilot 到数字协作者|重点|AI 助手开始被期待长期参与项目，而不只是临时补充内容。|人类从执行每一步转向设定目标、监督过程和验收结果。|https://code.claude.com/docs/en/best-practices|跨行业|Agent|综合|月度回顾
+2026|01|个人 AI 的常驻化趋势|小节点|AI 从被打开的网站，变成连接文件、消息和工具的常驻层。|个人 AI 开始成为产品形态，而不仅是聊天功能。|https://github.com/openclaw/openclaw|跨行业|Agent|综合|月度回顾
+2026|02|OpenClaw：让 AI 进入个人工作环境|重点|以个人环境为中心的 Agent 形态受到关注，重点转向授权后能做什么。|AI 被想象成连接本地资料、应用和日常任务的数字伙伴。|https://github.com/openclaw/openclaw|OpenClaw|Agent|综合|月度回顾
+2026|02|Claude Opus 首次测试百万 token 上下文|小节点|2 月 5 日，Anthropic 发布 Claude Opus 4.6，在 Opus 系列中首次提供 100 万 token 上下文窗口测试版。|审查大型代码库时，可以把更多相互依赖的文件放进同一次请求。|https://www.anthropic.com/news/claude-opus-4-6|Anthropic|大模型|海外|发布记录
+2026|02|Sonnet 4.6 成为 Claude 免费版默认模型|小节点|2 月 17 日，Anthropic 发布 Claude Sonnet 4.6，将其设为 Claude 网页端免费版和 Pro 版的默认模型，API 起价与 4.5 相同。|即使用户没有手动切换模型，同一条提示词的回答也可能随默认版本更新而改变。|https://www.anthropic.com/news/claude-sonnet-4-6|Anthropic|大模型|海外|发布记录
+2026|03|Agent 安全与授权成为日常问题|小节点|AI 能读取资料、调用工具和执行操作后，权限、确认和审计不可回避。|AI 越能做事，就越需要边界和可追溯记录。|https://www.anthropic.com/news/3-5-models-and-computer-use|跨行业|Agent|综合|月度回顾
+2026|04|从 Prompt Engineering 到 Harness Engineering|重点|行业转向设计 Agent 的上下文、工具、测试和反馈闭环。|可靠性不再只靠更强模型，而要靠更好的工作环境。|https://code.claude.com/docs/en/best-practices|跨行业|Agent|综合|月度回顾
+2026|04|DeepSeek V4 双版本接入 API|重点|4 月 24 日，DeepSeek API 上线 V4-Pro 和 V4-Flash，均支持 OpenAI Chat Completions 与 Anthropic 两种接口格式。|已经采用其中一种接口的应用，可以沿用原来的请求格式试用新模型。|https://api-docs.deepseek.com/updates/#date-2026-04-24|DeepSeek|大模型|中国|发布记录
+2026|05|Claude 让用户调节思考力度|小节点|5 月 28 日，Anthropic 发布 Claude Opus 4.8，同时在网页版开放思考力度设置。|同一个模型，快速改写和复杂推理可以用不同的思考预算。|https://www.anthropic.com/news/claude-opus-4-8|Anthropic|大模型|综合|发布记录
+2026|06|Claude Fable 5 发布三天后暂停访问|重点|6 月 9 日，Anthropic 发布 Claude Fable 5。12 日，公司暂停了 Fable 5 和 Mythos 5 的访问。|依赖云端模型的工作流，也要考虑服务突然中断时如何接手。|https://www.anthropic.com/news/claude-fable-5-mythos-5|Anthropic|大模型|综合|发布记录
+2026|07|Claude Fable 5 与 Mythos 5 恢复访问|小节点|Anthropic 在 6 月 30 日发布重新部署公告，7 月 1 日更新确认两款模型已恢复访问。|从暂停到恢复相隔近三周，发布日并不等于持续可用的起点。|https://www.anthropic.com/news/redeploying-fable-5|Anthropic|大模型|综合|发布记录
+2026|08|DeepSeek 开放视觉理解实验模型|小节点|8 月 21 日，DeepSeek 在 API 上线 V4-Flash-Vision-Exp，供开发者测试图像理解能力。|开发者可以把截图交给模型分析，少一道手动转述的步骤。|https://api-docs.deepseek.com/updates/#date-2026-08-21|DeepSeek|多模态|中国|发布记录
+2026|09|DeepSeek V4.1 Flash 原生支持视觉输入|重点|9 月 10 日，DeepSeek 发布 V4.1 Flash，替代上一代 Flash 和视觉实验模型。|文字和图片可以交给同一款正式模型处理，不必另选实验版本。|https://api-docs.deepseek.com/updates/#date-2026-09-10|DeepSeek|多模态|中国|发布记录
+2026|09|会议录音可以按说话人分段|小节点|9 月 30 日，Transformers 5.18 加入 Nemotron 3 Diarization，支持实时和离线区分最多八名说话人。|会议纪要可以先标出谁在何时发言，再把文字转写与录音时间对应起来。|https://github.com/huggingface/transformers/releases/tag/v5.18.0|NVIDIA、Hugging Face|多模态|海外|发布记录
+2026|10|DeepSeek 开放自研搜索接口|小节点|10 月 17 日，DeepSeek 将支撑自家联网检索的搜索引擎通过 API 开放给开发者。|开发者可以单独调用搜索服务，再决定把哪些资料交给模型。|https://api-docs.deepseek.com/updates/#date-2026-10-17|DeepSeek|Agent|中国|发布记录
+2026|10|vLLM 读取模型自带的工具解析模板|小节点|10 月 18 日，vLLM 0.32 加入通用解析器，能读取模型提供的 response_template。|模型带有兼容模板时，服务团队可以省去为它单写工具调用解析器的工作。|https://github.com/vllm-project/vllm/releases/tag/v0.32.0|vLLM|算力|海外|发布记录
+2026|11|Genie 4 让用户实时改写虚拟世界|重点|11 月 18 日，Google 开始向符合条件的 AI Ultra 订阅者开放 Genie 4。用户能在探索途中用文字改变天气、添加角色。|一句话改动的是正在探索的环境，用户可以接着走进去看结果。|https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/|Google|多模态|综合|发布记录
+2026|11|vLLM 根据预热后的显存分配缓存|小节点|11 月 16 日，vLLM 0.34 默认启用可扩展 KV 缓存，根据预热后剩余的显存决定容量。|部署模型时，缓存留多少空间会影响服务可以同时处理多少段对话。|https://github.com/vllm-project/vllm/releases/tag/v0.34.0|vLLM|算力|海外|发布记录
+2026|11|DeepSeek 开放文件输入与网页阅读|小节点|11 月 13 日，DeepSeek 向开发者开放文件输入、链接阅读等应用能力，由服务端处理工具调用和上下文组装。|开发者做文档问答时，可以把读取资料和组织输入的部分工作交给服务端。|https://api-docs.deepseek.com/updates/#date-2026-11-13|DeepSeek|Agent|中国|发布记录
+2026|12|DeepSeek 更新电脑操作能力|重点|12 月 14 日，DeepSeek 推出 V4.1-Flash-1214。配合智能体框架并获得授权后，模型可在后台读取屏幕、连续操作电脑。|让模型代办多步任务时，用户还要决定开放哪些权限、在哪一步接手。|https://api-docs.deepseek.com/updates/#date-2026-12-14|DeepSeek|Agent|中国|发布记录
+2026|12|Claude Code 正式支持从 MCP 服务获取技能|小节点|12 月 18 日，Claude Code 在 2.1.353 版发布说明中宣布，MCP 服务器提供的 Skills 已正式可用。|团队可以集中提供操作说明，减少每台电脑各自维护一份技能文件的工作。|https://github.com/anthropics/claude-code/releases/tag/v2.1.353|Anthropic|Agent|海外|发布记录
