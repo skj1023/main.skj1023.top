@@ -22,11 +22,11 @@
 2024|08|小模型、量化和本地 AI 扩散|小节点|模型压缩和消费级硬件让本地运行越来越可行。|AI 的未来不只属于云端，也进入个人电脑和边缘设备。|https://github.com/ggerganov/llama.cpp
 2024|09|o1：推理时间成为新变量|重点|OpenAI 把更多回答前计算用于复杂推理，推理模型成为新类别。|模型可以通过想得更久换取更好的复杂问题表现。|https://openai.com/index/introducing-openai-o1-preview/
 2024|10|Computer Use 与 Agent 工程问题暴露|小节点|模型尝试操作浏览器和桌面，可靠性、权限和安全成为核心问题。|Agent 的难点不只在模型，而在环境、工具、反馈和恢复。|https://www.anthropic.com/news/3-5-models-and-computer-use
-2024|11|AI 编程从补全走向代码库协作|重点|工具开始参与理解项目、编辑文件和运行测试。|开发者的工作单位从一行代码变成一个软件任务。|https://code.claude.com/docs/en/best-practices
+2024|11|Anthropic 发布模型上下文协议 MCP|重点|11 月 25 日，Anthropic 公开 MCP，定义 AI 应用连接数据源和工具的通用方式。|同一套连接器可以供多个兼容的 AI 应用使用。|https://www.anthropic.com/news/model-context-protocol
 2024|12|Gemini 2.0 与 o3：Agent 信号|重点|新一代模型同时强调推理、多模态和工具使用。|行业开始把能否完成任务放在能否生成漂亮答案之前。|https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/
 2025|01|DeepSeek-R1 与低成本推理冲击|重点|DeepSeek-R1 让推理、开源、蒸馏和成本效率成为全球讨论中心。|更强 AI 不一定只能走更大、更贵、更封闭的路线。|https://github.com/deepseek-ai/DeepSeek-R1
 2025|02|Claude 3.7：混合推理产品化|重点|思考模式和快速回答被放进同一个产品体验。|推理从实验室能力变成用户可以选择的工作模式。|https://www.anthropic.com/news/claude-3-7-sonnet
-2025|03|MCP：模型连接工具的接口层|重点|Anthropic 发布 Model Context Protocol，连接模型与数据、工具。|Agent 生态开始需要插座标准，而不只是更强模型。|https://www.anthropic.com/news/model-context-protocol
+2025|03|OpenAI 推出 Responses API|重点|3 月 11 日，OpenAI 发布 Responses API 和 Agents SDK，提供网页搜索、文件搜索和电脑操作工具。|开发者可以追踪智能体用了哪些工具，查找任务在哪一步出错。|https://openai.com/index/new-tools-for-building-agents/
 2025|04|Llama 4、GPT-4.1 与开发者工作流|重点|模型竞争继续向代码、长上下文、工具调用和成本效率集中。|模型能力和开发者环境、评测、权限与流程绑在一起。|https://ai.meta.com/blog/llama-4-multimodal-intelligence/
 2025|05|AI coding agent 与 vibe coding 扩散|重点|更多人用自然语言描述目标，让 AI 创建、修改和调试应用。|编程门槛下降，但审查、测试和需求表达更重要。|https://code.claude.com/docs/en/best-practices
 2025|06|Harness Engineering 成为新工程视角|重点|团队把工具、上下文、测试、反馈、权限和记忆设计成 Agent 工作环境。|Prompt 不再是全部，稳定 AI 工作依赖可观测、可恢复的 Harness。|https://code.claude.com/docs/en/best-practices
@@ -40,7 +40,11 @@
 2026|02|OpenClaw：让 AI 进入个人工作环境|重点|以个人环境为中心的 Agent 形态受到关注，重点转向授权后能做什么。|AI 被想象成连接本地资料、应用和日常任务的数字伙伴。|https://github.com/openclaw/openclaw
 2026|03|Agent 安全与授权成为日常问题|小节点|AI 能读取资料、调用工具和执行操作后，权限、确认和审计不可回避。|AI 越能做事，就越需要边界和可追溯记录。|https://www.anthropic.com/news/3-5-models-and-computer-use
 2026|04|从 Prompt Engineering 到 Harness Engineering|重点|行业转向设计 Agent 的上下文、工具、测试和反馈闭环。|可靠性不再只靠更强模型，而要靠更好的工作环境。|https://code.claude.com/docs/en/best-practices
-2026|05|Agent 评测从答案转向任务结果|小节点|实践开始观察完成率、失败恢复、成本、延迟和人工接管次数。|AI 的真实价值越来越像软件工程指标。|https://www.anthropic.com/news/model-context-protocol
-2026|06|AI 成为个人工作流的编排层|重点|研究、写作、开发、旅行和信息管理被连接成连续流程。|AI 从工具之一上移到协调工具的工作层。|https://github.com/openclaw/openclaw
-2026|07|人类重新定义“完成一件事”|小节点|当 AI 推进大量中间步骤，人类更关注目标、判断、取舍和责任。|工作单位从动作转向结果。|https://code.claude.com/docs/en/best-practices
-2026|08|我们站在：会做事，但还不够可靠|重点|截至当前，AI 已从聊天走向工具、代码、浏览器和个人环境，但稳定性与信任仍未解决。|下一阶段的核心问题是：什么时候可以放心让它做。|https://www.anthropic.com/news/model-context-protocol
+2026|05|Claude 让用户调节思考力度|小节点|5 月 28 日，Anthropic 发布 Claude Opus 4.8，同时在网页版开放思考力度设置。|同一个模型，快速改写和复杂推理可以用不同的思考预算。|https://www.anthropic.com/news/claude-opus-4-8
+2026|06|Claude Fable 5 发布三天后暂停访问|重点|6 月 9 日，Anthropic 发布 Claude Fable 5。12 日，公司暂停了 Fable 5 和 Mythos 5 的访问。|依赖云端模型的工作流，也要考虑服务突然中断时如何接手。|https://www.anthropic.com/news/claude-fable-5-mythos-5
+2026|07|Claude Fable 5 与 Mythos 5 恢复访问|小节点|Anthropic 在 6 月 30 日发布重新部署公告，7 月 1 日更新确认两款模型已恢复访问。|从暂停到恢复相隔近三周，发布日并不等于持续可用的起点。|https://www.anthropic.com/news/redeploying-fable-5
+2026|08|DeepSeek 开放视觉理解实验模型|小节点|8 月 21 日，DeepSeek 在 API 上线 V4-Flash-Vision-Exp，供开发者测试图像理解能力。|开发者可以把截图交给模型分析，少一道手动转述的步骤。|https://api-docs.deepseek.com/updates/#date-2026-08-21
+2026|09|DeepSeek V4.1 Flash 原生支持视觉输入|重点|9 月 10 日，DeepSeek 发布 V4.1 Flash，替代上一代 Flash 和视觉实验模型。|文字和图片可以交给同一款正式模型处理，不必另选实验版本。|https://api-docs.deepseek.com/updates/#date-2026-09-10
+2026|10|DeepSeek 开放自研搜索接口|小节点|10 月 17 日，DeepSeek 将支撑自家联网检索的搜索引擎通过 API 开放给开发者。|开发者可以单独调用搜索服务，再决定把哪些资料交给模型。|https://api-docs.deepseek.com/updates/#date-2026-10-17
+2026|11|Genie 4 让用户实时改写虚拟世界|重点|11 月 18 日，Google 开始向符合条件的 AI Ultra 订阅者开放 Genie 4。用户能在探索途中用文字改变天气、添加角色。|一句话改动的是正在探索的环境，用户可以接着走进去看结果。|https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/
+2026|12|DeepSeek 更新电脑操作能力|重点|12 月 14 日，DeepSeek 推出 V4.1-Flash-1214。配合智能体框架并获得授权后，模型可在后台读取屏幕、连续操作电脑。|让模型代办多步任务时，用户还要决定开放哪些权限、在哪一步接手。|https://api-docs.deepseek.com/updates/#date-2026-12-14
